@@ -64,11 +64,13 @@ Class balance after cleaning: 331,372 attack flows (77.8%) and 94,704 benign flo
 
 <!-- TODO: train + test totals (420,277) are lower than the cleaned dataset (426,076). Add one line here explaining the difference. -->
 
-![Class distribution in training and test sets](<img width="827" height="587" alt="image" src="https://github.com/user-attachments/assets/7f267d60-17a1-414b-b66e-1606431e397c" />
+![Class distribution in training and test sets](<img width="2068" height="1467" alt="fig_class_distributionn" src="https://github.com/user-attachments/assets/4393477b-c213-4292-bf83-567ccf881502" />
+
 )
 *Figure 1: Number of benign and attack flows in the training and test sets after cleaning and splitting.*
 
-![Attack families in the test set, seen vs unseen](figures/fig_seen_vs_unseenn.png)
+![Attack families in the test set, seen vs unseen](<img width="1580" height="1176" alt="fig_seen_vs_unseen" src="https://github.com/user-attachments/assets/7be759a8-6136-4c72-9b0f-5c93bdb53aaa" />
+)
 *Figure 2: Attack families in the test set. Differently coloured bars are families with no examples in the training set.*
 
 ## Methodology
@@ -132,7 +134,8 @@ Cross-validation F1 on the training set was 0.9997 ± 0.0001, while test F1 was 
 
 SHAP values were computed for the tuned XGBoost model on a random sample of 1,000 test flows. The top features were `Bwd Packets/s` (more than double the impact of any other feature), `Packet Length Min`, `Fwd Packet Length Min`, `URG Flag Count` and `ACK Flag Count`.
 
-![SHAP feature importance](figures/fig_shap_importancee.png)
+![SHAP feature importance](<img width="3788" height="4508" alt="fig_shap_importancee" src="https://github.com/user-attachments/assets/6af8fdb1-03d2-4765-81a4-dadc23a95189" />
+)
 *Figure 3: Mean absolute SHAP value per feature (top 20) for the tuned XGBoost model.*
 
 ## Key findings
