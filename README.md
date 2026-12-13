@@ -64,7 +64,8 @@ Class balance after cleaning: 331,372 attack flows (77.8%) and 94,704 benign flo
 
 <!-- TODO: train + test totals (420,277) are lower than the cleaned dataset (426,076). Add one line here explaining the difference. -->
 
-![Class distribution in training and test sets](figures/fig_class_distributionn.png)
+![Class distribution in training and test sets](<img width="827" height="587" alt="image" src="https://github.com/user-attachments/assets/7f267d60-17a1-414b-b66e-1606431e397c" />
+)
 *Figure 1: Number of benign and attack flows in the training and test sets after cleaning and splitting.*
 
 ![Attack families in the test set, seen vs unseen](figures/fig_seen_vs_unseenn.png)
