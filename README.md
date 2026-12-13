@@ -44,7 +44,7 @@ The thesis reviews 18 studies (4 surveys and 14 primary studies) and identifies 
 
 **CIC-DDoS2019**, created by the Canadian Institute for Cybersecurity. Flow-level data (summary statistics per network conversation) covering benign traffic and reflection and exploitation DDoS families.
 
-- Download: [dataset link]. The raw data is **not included** in this repository because of its size; see [`data/README.md`](data/README.md).
+- Download: [(https://www.kaggle.com/datasets/dhoogla/cicddos2019)]. The raw data is **not included** in this repository because of its size; see [`data/README.md`](data/README.md).
 - Raw flows: 431,371 with 77 features plus a `Label` column.
 
 **Cleaning**
