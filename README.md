@@ -197,12 +197,6 @@ SHAP values were computed for the tuned XGBoost model on a random sample of 1,00
 
 Python, pandas, NumPy, scikit-learn, XGBoost, TensorFlow/Keras, SHAP, Matplotlib. [add versions]
 
-## Thesis and citation
-
-The full thesis is in [`docs/`](docs/). If you use this work, please cite:
-
-> Nagarajan, E. D. *AI-Based Network Intrusion Detection System.* MSc Thesis, University of Limerick, [year].
-
 ## Author
 
 **Eniya Darshini Nagarajan**: [LinkedIn](https://www.linkedin.com/in/eniya-darshini) · [GitHub](https://github.com/Eniyadarshini)
